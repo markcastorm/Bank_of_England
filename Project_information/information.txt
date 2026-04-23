@@ -1,0 +1,83 @@
+i believe its a new dawn new begining its a new run book  howp you have gon through the previous code see how good it its and its architecture 
+(D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\
+"D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\config.py"
+"D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\extractor.py"
+"D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\file_generator.py"
+"D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\main.py"
+"D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\orchestrator.py"
+"D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\scraper.py"
+"D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\README.md")
+) analyze the scripts weel we gona use the architecture  
+but here are some aditional important instructions(D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\Project_information\PIPELINE_PROMPT.md)
+
+now weare getting started on a new runnbook(D:\Projects\SIMBA-RUNBOOKS\Bank_of_England\Project_information\Bank of England.docx) its .docx file you can use a script to read it
+
+we have no data file or metafile this file will be simple navigate the sile download the files rename theme as you save tho the output folder with time stamped sub folders for every run and latast subfolder always holding the latest file on every run simple as that
+
+lets get started 
+ets first start with the scraper.py 
+we need to  visit this link using selenium stealth ensure we mimic human clicks   and winreg too ensure it works for linux too other wise if it cant dont use it also ensure also works for headles true too
+lets visit this link
+(https://www.bankofengland.co.uk/markets/bank-of-england-market-operations-guide/results-and-usage-data)
+simple sites when the site loads dynamicaly it looks like this (D:\Projects\SIMBA-RUNBOOKS\Bank_of_England\Project_information\sample.txt)(D:\Projects\SIMBA-RUNBOOKS\Bank_of_England\Project_information\image1.png)
+dont try reading the full file its hudge lets concentrate on only what wee need 
+
+we need to handle the cookies first (<div class="cookie-notice is-visible">
+	<div class="cookie-notice__panel">
+		<div class="cookie-content content-block">
+			<h2 class="cookie-title exclude-navigation">Our use of cookies</h2>
+
+			<p>We use necessary cookies to make our site work. We’d also like to use some non-essential cookies (including third-party cookies) to help us improve the site. By clicking ‘Accept recommended settings’ on this banner, you accept our use of analytics cookies.&nbsp;  For more information on how these cookies work please see our <a href="/legal/privacy-and-cookie-policy">Cookie policy</a>.</p>
+
+			<button type="button" class="cookie__button btn btn-default" data-cookie="analytics">Accept recommended cookies</button>
+			<button type="button" class="cookie__button btn btn-default btn-neutral" data-cookie="necessary">Proceed with necessary cookies only</button>
+
+					</div>
+	</div>
+</div> and click on the Accept recommended cookies)(<button type="button" class="cookie__button btn btn-default" data-cookie="analytics">Accept recommended cookies</button>)
+
+
+now the next step is to download this files (Download excel files:
+- ‘Gilt purchase operational results (XLSX *MB)’
+- ‘Gilt sales operational results (XLSX *MB)
+
+)
+we search for this link or text dynaically (Gilt purchase operational results)(Gilt sales operational results) you can see we can findit here se we search for it dynamicaly  confirm it be for downloading (<div class="col9">
+      
+
+	<div class="content-block">
+					<p>The headline figure above takes into account any sales and redemptions. We publish a more detailed breakdown of our sales operations, including nominal and sales proceeds, in the spreadsheet below. This data is reported on a trade date basis and updated following any gilt operation.</p>
+		<ul class="list-links">
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/asset-purchase-facility/gilt-purchase-operational-results.xlsx" class="list-links__link icon-download">Gilt purchase operational results<span> (XLSX 1.2MB)</span></a></li>
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/asset-purchase-facility/gilt-sales-time-series.xlsx" class="list-links__link icon-download">Gilt sales operational results<span> (XLSX 0.8MB)</span></a></li>
+		</ul>
+	</div>
+
+
+	<div class="content-block">
+					<div class="content-block">We also publish data on gilt maturities and the overall maturity profile of the stock of gilts held in the APF, in terms of initial purchase proceeds, in the spreadsheet below:</div>
+		<ul class="list-links">
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/asset-purchase-facility/table-for-website.xlsx" class="list-links__link icon-download">Maturity profile of the stock of gilts held in the APF – Table<span> (XLSX 0.7MB)</span></a></li>
+		</ul>
+			<div class="content-block"><p><span style="color: black; background: white;">This profile is usually updated on Thursdays at 3pm when an APF operation has occurred in the preceding week and/or a gilt from the portfolio has reached maturity.</span></p></div>
+	</div>
+
+ </div>) cox the site structure might change clicking the 2 link will triger the download of the excell files that will be saved in the download folder with timestamped subfolders for every run 
+you can see (D:\Projects\SIMBA-RUNBOOKS\Bank_of_England\Project_information\gilt-purchase-operational-results.XLSX)(D:\Projects\SIMBA-RUNBOOKS\Bank_of_England\Project_information\gilt-sales-time-series.XLSX)
+so these ones are the onese we are supposed to save them to the output folder as instructed 
+(As result you will get two files:
+- ‘gilt-purchase-operational-results.xlsx’
+- ‘gilt-sales-time-series.xlsx’
+Change file names to:
+- ‘gilt-purchase-operational-results_YYYY-MM-DD.xlsx’
+- ‘gilt-sales-time-series_YYYY-MM-DD.xlsx’
+Where YYYY-MM-DD is the date when you download these files.
+)
+make the code dynamic dont wasted tokens no halucinations  simple and direct now get executing 
+
+
+
+
+
+
+

@@ -1,0 +1,2704 @@
+<html lang="en" class="menu-closed flexboxlegacy flexwrap flexbox objectfit object-fit"><!--<![endif]--><head>
+	<!-- brbdz -->
+	
+	<link rel="preload" as="style" href="/styles/boe.vendor.min.css?ver=98f91">
+<link rel="preload" as="style" href="/styles/BoE.min.css?ver=98f91">
+<link rel="preload" as="style" href="/-/media/css/cludosearchmin.css?ver=B59185">
+
+	
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-type" content="text/html; charset=utf-8">
+	<meta content="width=device-width, initial-scale=1.0" name="viewport">
+	
+
+<title>Results and usage data | Bank of England</title>
+<meta name="description" content="">
+<meta name="apple-mobile-web-app-title" content="Bank of England">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://www.bankofengland.co.uk/markets/bank-of-england-market-operations-guide/results-and-usage-data">
+<meta property="og:title" content="Results and usage data">
+<meta property="og:description" content="Results and usage data for our facilities">
+<meta property="og:image" content="https://www.bankofengland.co.uk/-/media/boe/images/logo/boe-default ">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.bankofengland.co.uk/markets/bank-of-england-market-operations-guide/results-and-usage-data">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Results and usage data">
+<meta name="twitter:description" content="Results and usage data for our facilities">
+<meta name="twitter:image" content="https://www.bankofengland.co.uk/-/media/boe/images/logo/boe-default ">
+
+	<iframe src="javascript:void(0)" title="" role="presentation" style="width: 0px; height: 0px; border: 0px; display: none;"></iframe><script type="text/javascript" src="//heatmaps.monsido.com/v1/heatmaps.js"></script><script src="https://script.crazyegg.com/pages/versioned/common-scripts/4ce8c7df8d425cc50464576824ed91eb.js" type="text/javascript" async=""></script><script type="text/javascript" async="" src="https://script.crazyegg.com/pages/scripts/0050/4709.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-WJQM5Y97BL&amp;cx=c&amp;gtm=4e64m0h2"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-5H35J9"></script><script>
+// akam-sw.js install script version 1.3.6
+"serviceWorker"in navigator&&"find"in[]&&function(){var e=new Promise(function(e){"complete"===document.readyState||!1?e():(window.addEventListener("load",function(){e()}),setTimeout(function(){"complete"!==document.readyState&&e()},1e4))}),n=window.akamServiceWorkerInvoked,r="1.3.6";if(n)aka3pmLog("akam-setup already invoked");else{window.akamServiceWorkerInvoked=!0,window.aka3pmLog=function(){window.akamServiceWorkerDebug&&console.log.apply(console,arguments)};function o(e){(window.BOOMR_mq=window.BOOMR_mq||[]).push(["addVar",{"sm.sw.s":e,"sm.sw.v":r}])}var i="/akam-sw.js",a=new Map;navigator.serviceWorker.addEventListener("message",function(e){var n,r,o=e.data;if(o.isAka3pm)if(o.command){var i=(n=o.command,(r=a.get(n))&&r.length>0?r.shift():null);i&&i(e.data.response)}else if(o.commandToClient)switch(o.commandToClient){case"enableDebug":window.akamServiceWorkerDebug||(window.akamServiceWorkerDebug=!0,aka3pmLog("Setup script debug enabled via service worker message"),v());break;case"boomerangMQ":o.payload&&(window.BOOMR_mq=window.BOOMR_mq||[]).push(o.payload)}aka3pmLog("akam-sw message: "+JSON.stringify(e.data))});var t=function(e){return new Promise(function(n){var r,o;r=e.command,o=n,a.has(r)||a.set(r,[]),a.get(r).push(o),navigator.serviceWorker.controller&&(e.isAka3pm=!0,navigator.serviceWorker.controller.postMessage(e))})},c=function(e){return t({command:"navTiming",navTiming:e})},s=null,m={},d=function(){var e=i;return s&&(e+="?othersw="+encodeURIComponent(s)),function(e,n){return new Promise(function(r,i){aka3pmLog("Registering service worker with URL: "+e),navigator.serviceWorker.register(e,n).then(function(e){aka3pmLog("ServiceWorker registration successful with scope: ",e.scope),r(e),o(1)}).catch(function(e){aka3pmLog("ServiceWorker registration failed: ",e),o(0),i(e)})})}(e,m)},g=navigator.serviceWorker.__proto__.register;if(navigator.serviceWorker.__proto__.register=function(n,r){return n.includes(i)?g.call(this,n,r):(aka3pmLog("Overriding registration of service worker for: "+n),s=new URL(n,window.location.href),m=r,navigator.serviceWorker.controller?new Promise(function(n,r){var o=navigator.serviceWorker.controller.scriptURL;if(o.includes(i)){var a=encodeURIComponent(s);o.includes(a)?(aka3pmLog("Cancelling registration as we already integrate other SW: "+s),navigator.serviceWorker.getRegistration().then(function(e){n(e)})):e.then(function(){aka3pmLog("Unregistering existing 3pm service worker"),navigator.serviceWorker.getRegistration().then(function(e){e.unregister().then(function(){return d()}).then(function(e){n(e)}).catch(function(e){r(e)})})})}else aka3pmLog("Cancelling registration as we already have akam-sw.js installed"),navigator.serviceWorker.getRegistration().then(function(e){n(e)})}):g.call(this,n,r))},navigator.serviceWorker.controller){var u=navigator.serviceWorker.controller.scriptURL;u.includes("/akam-sw.js")||u.includes("/akam-sw-preprod.js")||u.includes("/threepm-sw.js")||(aka3pmLog("Detected existing service worker. Removing and re-adding inside akam-sw.js"),s=new URL(u,window.location.href),e.then(function(){navigator.serviceWorker.getRegistration().then(function(e){m={scope:e.scope},e.unregister(),d()})}))}else e.then(function(){window.akamServiceWorkerPreprod&&(i="/akam-sw-preprod.js"),d()});if(window.performance){var w=window.performance.timing,l=w.responseEnd-w.responseStart;c(l)}e.then(function(){t({command:"pageLoad"})});var k=!1;function v(){window.akamServiceWorkerDebug&&!k&&(k=!0,aka3pmLog("Initializing debug functions at window scope"),window.aka3pmInjectSwPolicy=function(e){return t({command:"updatePolicy",policy:e})},window.aka3pmDisableInjectedPolicy=function(){return t({command:"disableInjectedPolicy"})},window.aka3pmDeleteInjectedPolicy=function(){return t({command:"deleteInjectedPolicy"})},window.aka3pmGetStateAsync=function(){return t({command:"getState"})},window.aka3pmDumpState=function(){aka3pmGetStateAsync().then(function(e){aka3pmLog(JSON.stringify(e,null,"\t"))})},window.aka3pmInjectTiming=function(e){return c(e)},window.aka3pmUpdatePolicyFromNetwork=function(){return t({command:"pullPolicyFromNetwork"})})}v()}}();</script>
+<script>
+	var CheckCookies = {
+		getCookie: function (cname) {
+			var name = cname + "=";
+			var decodedCookie = decodeURIComponent(document.cookie);
+			var ca = decodedCookie.split(';');
+			for (var i = 0; i < ca.length; i++) {
+				var c = ca[i];
+				while (c.charAt(0) === ' ') {
+					c = c.substring(1);
+				}
+				if (c.indexOf(name) === 0) {
+					return c.substring(name.length, c.length);
+				}
+			}
+			return "";
+		}
+	};
+	var SetAnalytics = {
+		setTagManager: function () {
+			var hasConsentAnalytics = CheckCookies.getCookie('boeconsent');
+			if (hasConsentAnalytics === "analytics") {
+				(function (w, d, s, l, i) {
+					w[l] = w[l] || []; w[l].push({
+						'gtm.start':
+							new Date().getTime(), event: 'gtm.js'
+					}); var f = d.getElementsByTagName(s)[0],
+						j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+							'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+				})(window, document, 'script', 'dataLayer', 'GTM-5H35J9');
+			}
+		},
+	}
+	SetAnalytics.setTagManager();
+	</script>
+
+	<script>
+		var el = document.getElementsByTagName('html')[0];
+		if (el.classList) {
+			el.classList.remove('no-js');
+		} else {
+			el.className = el.className.replace('no-js', '');
+		}
+	</script>
+
+	
+	<link href="/styles/boe.vendor.min.css?ver=98f91" rel="stylesheet" media="screen,print">
+<link href="/styles/BoE.min.css?ver=98f91" rel="stylesheet" media="screen,print">
+<link href="/-/media/css/cludosearchmin.css?ver=B59185" rel="stylesheet" media="screen">
+
+	
+		<!-- Tracking Disabled -->
+	<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?ver=98f91">
+	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?ver=98f91">
+	<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png?ver=98f91">
+	<link rel="icon" type="image/png" sizes="180x180" href="/favicon-180x180.png?ver=98f91">
+	<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png?ver=98f91">
+	<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512x512.png?ver=98f91">
+
+	<link rel="icon" href="/favicon.ico?ver=98f91" sizes="any">
+	<link rel="icon" href="/favicon.svg?ver=98f91" type="image/svg+xml">
+	<link rel="apple-touch-icon" href="/apple-touch-icon.png?ver=98f91">
+
+
+<script>(window.BOOMR_mq=window.BOOMR_mq||[]).push(["addVar",{"rua.upush":"false","rua.cpush":"false","rua.upre":"false","rua.cpre":"false","rua.uprl":"false","rua.cprl":"false","rua.cprf":"false","rua.trans":"SJ-169446a0-5b5c-45af-82ae-7098fe8b2f30","rua.cook":"true","rua.ims":"false","rua.ufprl":"false","rua.cfprl":"true","rua.isuxp":"false","rua.texp":"norulematch","rua.ceh":"false","rua.ueh":"false","rua.ieh.st":"0"}]);</script>
+                              <script>!function(a){var e="https://s.go-mpulse.net/boomerang/",t="addEventListener";if("False"=="True")a.BOOMR_config=a.BOOMR_config||{},a.BOOMR_config.PageParams=a.BOOMR_config.PageParams||{},a.BOOMR_config.PageParams.pci=!0,e="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="9R3WH-S6EDC-8JGQW-55286-CGTTF",function(){function n(e){a.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!a.BOOMR||!a.BOOMR.version&&!a.BOOMR.snippetExecuted){a.BOOMR=a.BOOMR||{},a.BOOMR.snippetExecuted=!0;var i,_,o,r=document.createElement("iframe");if(a[t])a[t]("load",n,!1);else if(a.attachEvent)a.attachEvent("onload",n);r.src="javascript:void(0)",r.title="",r.role="presentation",(r.frameElement||r).style.cssText="width:0;height:0;border:0;display:none;",o=document.getElementsByTagName("script")[0],o.parentNode.insertBefore(r,o);try{_=r.contentWindow.document}catch(O){i=document.domain,r.src="javascript:var d=document.open();d.domain='"+i+"';void(0);",_=r.contentWindow.document}_.open()._l=function(){var a=this.createElement("script");if(i)this.domain=i;a.id="boomr-if-as",a.src=e+"9R3WH-S6EDC-8JGQW-55286-CGTTF",BOOMR_lstart=(new Date).getTime(),this.body.appendChild(a)},_.write("<bo"+'dy onload="document._l();">'),_.close()}}(),"".length>0)if(a&&"performance"in a&&a.performance&&"function"==typeof a.performance.setResourceTimingBufferSize)a.performance.setResourceTimingBufferSize();!function(){if(BOOMR=a.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var e="true"=="true"?1:0,t="cookiepresent",n="yxw26haxztv2a2pjyeha-f-2a9ddaf82-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,_={"ak.v":"39","ak.cp":"445139","ak.ai":parseInt("286733",10),"ak.ol":"0","ak.cr":190,"ak.ipv":4,"ak.proto":"h2","ak.rid":"110027c","ak.r":45582,"ak.a2":e,"ak.m":"a","ak.n":"essl","ak.bpcip":"197.237.175.0","ak.cport":53537,"ak.gh":"88.221.75.90","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1776926990","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==rtDO2H/n4ksfgAFeCtRdeqBpHnNHmKibR3RWw2ff45zi+fiuX1TUFu4WR4ljaTbqBS3UhZwS1C+nXtCnMey/sOrCkuBcFeZ5VMachcz7bwU8MvFwmegpfuj8bxh/udC7URjdC88HtzTzxDh8t5upEg1mF6roeLrDfzni0dWyDmvH/Xy3kfrGR62Glc/tf0Xy5cA1eNvmnmQEi6NVduH/wLMrE/WnVFQJfrE1j1vQU4pZaWlb+jHlmK1JjpGW0QqrQQaH16pUI1SWV2FPGCJIYA44WU6k0pTuUNpT/qp0TP4K6AFCoLYELyFTxRffvBwrnKgAqaYQ15iyrOQHL+e8fO5vo8487z41jwsIutOEhSfCuErsqLmvGMx/ICDjYwUoPuCsJwBfYy48XViFBuh2gD/PjMlVKbHimzBii2OY3pA=","ak.pv":"348","ak.dpoabenc":"","ak.tf":i};if(""!==t)_["ak.ruds"]=t;var o={i:!1,av:function(e){var t="http.initiator";if(e&&(!e[t]||"spa_hard"===e[t]))_["ak.feo"]=void 0!==a.aFeoApplied?1:0,BOOMR.addVar(_)},rv:function(){var a=["ak.bpcip","ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(a)}};BOOMR.plugins.AK={akVars:_,akDNSPreFetchDomain:n,init:function(){if(!o.i){var a=BOOMR.subscribe;a("before_beacon",o.av,null,null),a("onbeacon",o.rv,null,null),o.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body class="non-touch js-focus-visible" data-new-gr-c-s-check-loaded="14.1285.0" data-gr-ext-installed="">
+		<div class="wrap" itemscope="" itemtype="http://schema.org/WebPage">
+
+
+<div class="cookie-notice">
+	<div class="cookie-notice__panel">
+		<div class="cookie-content content-block">
+			<h2 class="cookie-title exclude-navigation">Our use of cookies</h2>
+
+			<p>We use necessary cookies to make our site work. We’d also like to use some non-essential cookies (including third-party cookies) to help us improve the site. By clicking ‘Accept recommended settings’ on this banner, you accept our use of analytics cookies.&nbsp;  For more information on how these cookies work please see our <a href="/legal/privacy-and-cookie-policy">Cookie policy</a>.</p>
+
+			<button type="button" class="cookie__button btn btn-default" data-cookie="analytics">Accept recommended cookies</button>
+			<button type="button" class="cookie__button btn btn-default btn-neutral" data-cookie="necessary">Proceed with necessary cookies only</button>
+
+					</div>
+	</div>
+</div>		<div class="nav-bypass">
+			<a href="#main-content" class="nav-bypass__link">Skip to main content</a>
+		</div>
+		
+<header class="global-header" itemscope="" itemtype="http://schema.org/WPHeader">
+    <div class="container">
+        <div class="col12">
+            <div class="header-brand" itemscope="" itemtype="http://schema.org/Organisation">
+                
+
+	<a class="header-logo " itemscope="" itemtype="http://schema.org/Brand" href="/">
+		<img src="/-/media/boe/images/logo/logo-boe.svg?iar=0&amp;mh=61&amp;hash=2C88D4FFDD47844D6BD2541F5A92D70F" alt="Bank of England home">
+
+	</a>
+
+            </div>
+
+            <div class="header-nav" id="menu">
+                <nav class="container-nav-primary" id="container-nav-primary" role="navigation" aria-label="Main navigation" itemscope="" itemtype="http://schema.org/SiteNavigationElement" data-nav-primary="">
+                    <button class="nav-primary__button" aria-controls="main-menu" data-nav-toggle="">
+                        <span class="icon-menu"><span class="visually-hidden">Main menu</span></span>
+                        <span class="icon-cross"><span class="visually-hidden">Close main menu</span></span>
+                    </button>
+                    <ul class="nav-primary" id="main-menu">
+                        
+                        
+
+<li class="nav-primary__list-item nav-primary__list-item--has-children" data-nav-has-children="">
+    <span class="nav-primary__link">
+        Topics
+    </span>
+    <button class="nav-primary__dropdown-toggle" aria-expanded="false">
+		<span class="visually-hidden">
+			Open Topics sub menu
+		</span>
+	</button>
+    <ul class="nav-primary__sublist" aria-hidden="true">
+        <li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+            <a href="#" class="nav-primary__sublist-link" data-nav-back="">
+                Back <span class="visually-hidden">to main menu</span>
+            </a>
+        </li>
+            <li class="nav-primary__sublist-item nav-primary__sublist-item--has-children" data-nav-has-children="">
+                    <a href="/banknotes" class="nav-primary__sublist-link">
+                        Banknotes
+                    </a>
+                                    <button class="nav-primary__dropdown-toggle" aria-expanded="false">
+                        <span class="visually-hidden">Open Banknotes sub menu</span>
+                    </button>
+                    <ul class="nav-primary__sublist" aria-hidden="true">
+                        <li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+                            <a href="#" class="nav-primary__sublist-link" data-nav-back="">
+                                Back <span class="visually-hidden">to main menu</span>
+                            </a>
+                        </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/banknotes/counterfeit-banknotes" class="nav-primary__sublist-link">
+                                    Counterfeit banknotes 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/banknotes/current-banknotes" class="nav-primary__sublist-link">
+                                    Current banknotes 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/banknotes/damaged-and-contaminated-banknotes" class="nav-primary__sublist-link">
+                                    Damaged and contaminated banknotes 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/banknotes/exchanging-old-banknotes" class="nav-primary__sublist-link">
+                                    Exchanging old banknotes 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/banknotes/note-circulation-scheme" class="nav-primary__sublist-link">
+                                    Note Circulation Scheme 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/banknotes/retailers-and-businesses" class="nav-primary__sublist-link">
+                                    Advice for retailers and businesses 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/banknotes/scottish-and-northern-ireland-banknotes" class="nav-primary__sublist-link">
+                                    Scottish and Northern Ireland banknotes 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/banknotes/using-images-of-banknotes" class="nav-primary__sublist-link">
+                                    Using images of banknotes 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/banknotes/wholesale-cash-supervision" class="nav-primary__sublist-link">
+                                    Wholesale cash supervision 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/banknotes/withdrawn-banknotes" class="nav-primary__sublist-link">
+                                    Withdrawn banknotes 
+                                </a>
+                            </li>
+					</ul>
+            </li>
+            <li class="nav-primary__sublist-item nav-primary__sublist-item--has-children" data-nav-has-children="">
+                    <a href="/careers" class="nav-primary__sublist-link">
+                        Careers
+                    </a>
+                                    <button class="nav-primary__dropdown-toggle" aria-expanded="false">
+                        <span class="visually-hidden">Open Careers sub menu</span>
+                    </button>
+                    <ul class="nav-primary__sublist" aria-hidden="true">
+                        <li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+                            <a href="#" class="nav-primary__sublist-link" data-nav-back="">
+                                Back <span class="visually-hidden">to main menu</span>
+                            </a>
+                        </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/careers/application-tips" class="nav-primary__sublist-link">
+                                    Application tips 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/careers/career-returner" class="nav-primary__sublist-link">
+                                    Career Returner Programme 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/careers/future-talent" class="nav-primary__sublist-link">
+                                    Future talent 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/careers/our-locations" class="nav-primary__sublist-link">
+                                    Our locations 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/careers/research-careers" class="nav-primary__sublist-link">
+                                    Research careers 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/careers/we-value-diversity-and-inclusion" class="nav-primary__sublist-link">
+                                    We value diversity and inclusion 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/careers/what-we-offer-you" class="nav-primary__sublist-link">
+                                    What we offer you 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/careers/why-you-should-join-us" class="nav-primary__sublist-link">
+                                    Why you should join us 
+                                </a>
+                            </li>
+					</ul>
+            </li>
+            <li class="nav-primary__sublist-item">
+                    <a href="/climate-change" class="nav-primary__sublist-link">
+                        Climate change
+                    </a>
+                            </li>
+            <li class="nav-primary__sublist-item">
+                    <a href="/the-digital-pound" class="nav-primary__sublist-link">
+                        Digital pound
+                    </a>
+                            </li>
+            <li class="nav-primary__sublist-item nav-primary__sublist-item--has-children" data-nav-has-children="">
+                    <a href="/education" class="nav-primary__sublist-link">
+                        Education
+                    </a>
+                                    <button class="nav-primary__dropdown-toggle" aria-expanded="false">
+                        <span class="visually-hidden">Open Education sub menu</span>
+                    </button>
+                    <ul class="nav-primary__sublist" aria-hidden="true">
+                        <li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+                            <a href="#" class="nav-primary__sublist-link" data-nav-back="">
+                                Back <span class="visually-hidden">to main menu</span>
+                            </a>
+                        </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/education/competitions" class="nav-primary__sublist-link">
+                                    Competitions 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/education/education-resources" class="nav-primary__sublist-link">
+                                    Education resources 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/education/research-support-programme" class="nav-primary__sublist-link">
+                                    Research support programme 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/education/school-visits" class="nav-primary__sublist-link">
+                                    Request a speaker for your school 
+                                </a>
+                            </li>
+					</ul>
+            </li>
+            <li class="nav-primary__sublist-item nav-primary__sublist-item--has-children" data-nav-has-children="">
+                    <a href="/financial-stability" class="nav-primary__sublist-link">
+                        Financial stability
+                    </a>
+                                    <button class="nav-primary__dropdown-toggle" aria-expanded="false">
+                        <span class="visually-hidden">Open Financial stability sub menu</span>
+                    </button>
+                    <ul class="nav-primary__sublist" aria-hidden="true">
+                        <li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+                            <a href="#" class="nav-primary__sublist-link" data-nav-back="">
+                                Back <span class="visually-hidden">to main menu</span>
+                            </a>
+                        </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/financial-stability/digital-securities-sandbox" class="nav-primary__sublist-link">
+                                    Digital Securities Sandbox (DSS) 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/financial-stability/financial-market-infrastructure-supervision" class="nav-primary__sublist-link">
+                                    Financial market infrastructure supervision 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/financial-stability/operational-resilience-of-the-financial-sector" class="nav-primary__sublist-link">
+                                    Operational resilience of the financial sector 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/financial-stability/resolution" class="nav-primary__sublist-link">
+                                    Resolution 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/financial-stability/trade-repository-data" class="nav-primary__sublist-link">
+                                    Trade Repository (TR) Data Collections 
+                                </a>
+                            </li>
+					</ul>
+            </li>
+            <li class="nav-primary__sublist-item">
+                    <a href="/gold" class="nav-primary__sublist-link">
+                        Gold
+                    </a>
+                            </li>
+            <li class="nav-primary__sublist-item nav-primary__sublist-item--has-children" data-nav-has-children="">
+                    <a href="/markets" class="nav-primary__sublist-link">
+                        Markets
+                    </a>
+                                    <button class="nav-primary__dropdown-toggle" aria-expanded="false">
+                        <span class="visually-hidden">Open Markets sub menu</span>
+                    </button>
+                    <ul class="nav-primary__sublist" aria-hidden="true">
+                        <li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+                            <a href="#" class="nav-primary__sublist-link" data-nav-back="">
+                                Back <span class="visually-hidden">to main menu</span>
+                            </a>
+                        </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/markets/bank-of-england-market-operations-guide" class="nav-primary__sublist-link">
+                                    Bank of England Market Operations Guide 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/markets/eligible-collateral" class="nav-primary__sublist-link">
+                                    Eligible collateral 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/markets/fair-and-effective-markets" class="nav-primary__sublist-link">
+                                    Fair and Effective Markets  
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/markets/foreign-currency-reserves" class="nav-primary__sublist-link">
+                                    Foreign currency reserves 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/markets/greening-the-corporate-bond-purchase-scheme" class="nav-primary__sublist-link">
+                                    Greening our Corporate Bond Purchase Scheme (CBPS) 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/markets/market-intelligence" class="nav-primary__sublist-link">
+                                    Market intelligence 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/markets/money-markets-committee-and-uk-money-markets-code" class="nav-primary__sublist-link">
+                                    Money Markets Committee and UK Money Markets Code 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/markets/collateral-and-settlement" class="nav-primary__sublist-link">
+                                    Settlement and collateral management 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/markets/sonia-benchmark" class="nav-primary__sublist-link">
+                                    SONIA interest rate benchmark 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/markets/the-sterling-bond-portfolio" class="nav-primary__sublist-link">
+                                    The Sterling Bond Portfolio 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/markets/transition-to-sterling-risk-free-rates-from-libor" class="nav-primary__sublist-link">
+                                    Transition from LIBOR to risk-free rates 
+                                </a>
+                            </li>
+					</ul>
+            </li>
+            <li class="nav-primary__sublist-item nav-primary__sublist-item--has-children" data-nav-has-children="">
+                    <a href="/monetary-policy" class="nav-primary__sublist-link">
+                        Monetary policy
+                    </a>
+                                    <button class="nav-primary__dropdown-toggle" aria-expanded="false">
+                        <span class="visually-hidden">Open Monetary policy sub menu</span>
+                    </button>
+                    <ul class="nav-primary__sublist" aria-hidden="true">
+                        <li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+                            <a href="#" class="nav-primary__sublist-link" data-nav-back="">
+                                Back <span class="visually-hidden">to main menu</span>
+                            </a>
+                        </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/monetary-policy/inflation" class="nav-primary__sublist-link">
+                                    Inflation and the 2% target 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/monetary-policy/quantitative-easing" class="nav-primary__sublist-link">
+                                    Quantitative easing 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/monetary-policy/the-interest-rate-bank-rate" class="nav-primary__sublist-link">
+                                    Interest rates and Bank Rate 
+                                </a>
+                            </li>
+					</ul>
+            </li>
+            <li class="nav-primary__sublist-item nav-primary__sublist-item--has-children" data-nav-has-children="">
+                    <a href="/payment-and-settlement" class="nav-primary__sublist-link">
+                        Payment and settlement
+                    </a>
+                                    <button class="nav-primary__dropdown-toggle" aria-expanded="false">
+                        <span class="visually-hidden">Open Payment and settlement sub menu</span>
+                    </button>
+                    <ul class="nav-primary__sublist" aria-hidden="true">
+                        <li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+                            <a href="#" class="nav-primary__sublist-link" data-nav-back="">
+                                Back <span class="visually-hidden">to main menu</span>
+                            </a>
+                        </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/payment-and-settlement/banking-services" class="nav-primary__sublist-link">
+                                    Banking services 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/payment-and-settlement/chaps" class="nav-primary__sublist-link">
+                                    CHAPS 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/payment-and-settlement/cross-border-payments" class="nav-primary__sublist-link">
+                                    Cross-border payments 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/payment-and-settlement/payment-and-settlement-statistics" class="nav-primary__sublist-link">
+                                    Payment and settlement statistics 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/payment-and-settlement/rtgs-renewal-programme" class="nav-primary__sublist-link">
+                                    RTGS Renewal Programme 
+                                </a>
+                            </li>
+					</ul>
+            </li>
+            <li class="nav-primary__sublist-item nav-primary__sublist-item--has-children" data-nav-has-children="">
+                    <a href="/prudential-regulation" class="nav-primary__sublist-link">
+                        Prudential regulation
+                    </a>
+                                    <button class="nav-primary__dropdown-toggle" aria-expanded="false">
+                        <span class="visually-hidden">Open Prudential regulation sub menu</span>
+                    </button>
+                    <ul class="nav-primary__sublist" aria-hidden="true">
+                        <li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+                            <a href="#" class="nav-primary__sublist-link" data-nav-back="">
+                                Back <span class="visually-hidden">to main menu</span>
+                            </a>
+                        </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/prudential-regulation/authorisations" class="nav-primary__sublist-link">
+                                    Authorisations 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/prudential-regulation/new-bank-start-up-unit" class="nav-primary__sublist-link">
+                                    New Bank Start-up Unit 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/prudential-regulation/new-insurer-start-up-unit" class="nav-primary__sublist-link">
+                                    New Insurer Start-up Unit 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/prudential-regulation/policy" class="nav-primary__sublist-link">
+                                    Policy 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/prudential-regulation/prudential-and-resolution-policy-index" class="nav-primary__sublist-link">
+                                    Prudential and Resolution Policy Index 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/prudential-regulation/regulatory-reporting" class="nav-primary__sublist-link">
+                                    Regulatory reporting 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/prudential-regulation/secondary-competition-objective" class="nav-primary__sublist-link">
+                                    Our secondary objectives 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/prudential-regulation/supervision" class="nav-primary__sublist-link">
+                                    Supervision 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/prudential-regulation/the-bank-of-england-enforcement" class="nav-primary__sublist-link">
+                                    The Bank of England’s approach to enforcement 
+                                </a>
+                            </li>
+					</ul>
+            </li>
+            <li class="nav-primary__sublist-item nav-primary__sublist-item--has-children" data-nav-has-children="">
+                    <a href="/research" class="nav-primary__sublist-link">
+                        Research
+                    </a>
+                                    <button class="nav-primary__dropdown-toggle" aria-expanded="false">
+                        <span class="visually-hidden">Open Research sub menu</span>
+                    </button>
+                    <ul class="nav-primary__sublist" aria-hidden="true">
+                        <li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+                            <a href="#" class="nav-primary__sublist-link" data-nav-back="">
+                                Back <span class="visually-hidden">to main menu</span>
+                            </a>
+                        </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/research/bank-of-england-agenda-for-research" class="nav-primary__sublist-link">
+                                    Bank of England Agenda for Research, 2025-2028 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/research/fintech" class="nav-primary__sublist-link">
+                                    Fintech 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/research/future-finance" class="nav-primary__sublist-link">
+                                    The Future of Finance - our response 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/research/visitor-programme" class="nav-primary__sublist-link">
+                                    Research Visitor Programme 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/research/research-funding-and-fellowships" class="nav-primary__sublist-link">
+                                    Research funding and fellowships 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/research/researchers" class="nav-primary__sublist-link">
+                                    Researchers 
+                                </a>
+                            </li>
+					</ul>
+            </li>
+            <li class="nav-primary__sublist-item nav-primary__sublist-item--has-children" data-nav-has-children="">
+                    <a href="/statistics" class="nav-primary__sublist-link">
+                        Statistics
+                    </a>
+                                    <button class="nav-primary__dropdown-toggle" aria-expanded="false">
+                        <span class="visually-hidden">Open Statistics sub menu</span>
+                    </button>
+                    <ul class="nav-primary__sublist" aria-hidden="true">
+                        <li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+                            <a href="#" class="nav-primary__sublist-link" data-nav-back="">
+                                Back <span class="visually-hidden">to main menu</span>
+                            </a>
+                        </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/statistics/banknote" class="nav-primary__sublist-link">
+                                    Banknote statistics 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/statistics/tables" class="nav-primary__sublist-link">
+                                    Bankstats tables 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/statistics/data-collection" class="nav-primary__sublist-link">
+                                    Data collection 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/statistics/exchange-rates" class="nav-primary__sublist-link">
+                                    Exchange rates 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/statistics/gold" class="nav-primary__sublist-link">
+                                    Gold statistics 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/statistics/gdp-real-time-database" class="nav-primary__sublist-link">
+                                    Gross Domestic Product Real-Time Database 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/statistics/research-datasets" class="nav-primary__sublist-link">
+                                    Research datasets 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/statistics/statistics-requested-by-users" class="nav-primary__sublist-link">
+                                    Statistics requested by users 
+                                </a>
+                            </li>
+                            <li class="nav-primary__sublist-item">
+                                <a href="/statistics/yield-curves" class="nav-primary__sublist-link">
+                                    Yield curves 
+                                </a>
+                            </li>
+					</ul>
+            </li>
+    </ul>
+</li>
+
+                        
+                                <li class="nav-primary__list-item nav-primary__list-item--has-children" data-nav-has-children="">
+
+            <a href="/about" class="nav-primary__link">
+                <span>About</span>
+            </a>
+				<button class="nav-primary__dropdown-toggle" aria-expanded="false">
+					<span class="visually-hidden">Open About sub menu</span>
+			    </button>
+				<ul class="nav-primary__sublist" aria-hidden="true">
+					<li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+						<a href="#" class="nav-primary__sublist-link" data-nav-back="">
+							Back <span class="visually-hidden">to main menu</span>
+						</a>
+					</li>
+                    <li class="nav-primary__sublist-item nav-primary__sublist-item--has-children" data-nav-has-children="">
+                        <a href="/about/get-involved" class="nav-primary__sublist-link">
+                                Get involved
+                        </a>
+                            <button class="nav-primary__dropdown-toggle" aria-expanded="false">
+                                <span class="visually-hidden">Open Get involved sub menu</span>
+                            </button>
+                            <ul class="nav-primary__sublist" aria-hidden="true">
+                                <li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+                                    <a href="#" class="nav-primary__sublist-link" data-nav-back="">
+                                        Back <span class="visually-hidden">to main menu</span>
+                                    </a>
+                                </li>
+                                        <li class="nav-primary__sublist-item">
+                                            <a href="/about/get-involved/citizens-panels" class="nav-primary__sublist-link">
+                                                Citizens’ Forum
+                                            </a>
+                                        </li>
+                                        <li class="nav-primary__sublist-item">
+                                            <a href="/about/get-involved/community-forums" class="nav-primary__sublist-link">
+                                                Community Forum
+                                            </a>
+                                        </li>
+                                        <li class="nav-primary__sublist-item">
+                                            <a href="/about/get-involved/community-partners" class="nav-primary__sublist-link">
+                                                Partners
+                                            </a>
+                                        </li>
+                                        <li class="nav-primary__sublist-item">
+                                            <a href="/about/get-involved/youth-forum" class="nav-primary__sublist-link">
+                                                Youth Voice
+                                            </a>
+                                        </li>
+                            </ul>
+                    </li>
+                    <li class="nav-primary__sublist-item nav-primary__sublist-item--has-children" data-nav-has-children="">
+                        <a href="/about/governance-and-funding" class="nav-primary__sublist-link">
+                                Governance and funding
+                        </a>
+                            <button class="nav-primary__dropdown-toggle" aria-expanded="false">
+                                <span class="visually-hidden">Open Governance and funding sub menu</span>
+                            </button>
+                            <ul class="nav-primary__sublist" aria-hidden="true">
+                                <li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+                                    <a href="#" class="nav-primary__sublist-link" data-nav-back="">
+                                        Back <span class="visually-hidden">to main menu</span>
+                                    </a>
+                                </li>
+                                        <li class="nav-primary__sublist-item">
+                                            <a href="/about/governance-and-funding/staff-codes-and-policies" class="nav-primary__sublist-link">
+                                                Staff codes and policies
+                                            </a>
+                                        </li>
+                            </ul>
+                    </li>
+                    <li class="nav-primary__sublist-item">
+                        <a href="/about/history" class="nav-primary__sublist-link">
+                                History
+                        </a>
+                    </li>
+                    <li class="nav-primary__sublist-item nav-primary__sublist-item--has-children" data-nav-has-children="">
+                        <a href="/about/people" class="nav-primary__sublist-link">
+                                Our people
+                        </a>
+                            <button class="nav-primary__dropdown-toggle" aria-expanded="false">
+                                <span class="visually-hidden">Open Our people sub menu</span>
+                            </button>
+                            <ul class="nav-primary__sublist" aria-hidden="true">
+                                <li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+                                    <a href="#" class="nav-primary__sublist-link" data-nav-back="">
+                                        Back <span class="visually-hidden">to main menu</span>
+                                    </a>
+                                </li>
+                                        <li class="nav-primary__sublist-item">
+                                            <a href="/about/people/agents" class="nav-primary__sublist-link">
+                                                Agents
+                                            </a>
+                                        </li>
+                                        <li class="nav-primary__sublist-item">
+                                            <a href="/about/people/chief-cashiers" class="nav-primary__sublist-link">
+                                                Chief Cashiers
+                                            </a>
+                                        </li>
+                                        <li class="nav-primary__sublist-item">
+                                            <a href="/about/people/court-of-directors" class="nav-primary__sublist-link">
+                                                Court of Directors
+                                            </a>
+                                        </li>
+                                        <li class="nav-primary__sublist-item">
+                                            <a href="/about/people/executive-directors" class="nav-primary__sublist-link">
+                                                Executive Directors
+                                            </a>
+                                        </li>
+                                        <li class="nav-primary__sublist-item">
+                                            <a href="/about/people/financial-policy-committee" class="nav-primary__sublist-link">
+                                                Financial Policy Committee
+                                            </a>
+                                        </li>
+                                        <li class="nav-primary__sublist-item">
+                                            <a href="/about/people/fmi-committee" class="nav-primary__sublist-link">
+                                                Financial Market Infrastructure Committee
+                                            </a>
+                                        </li>
+                                        <li class="nav-primary__sublist-item">
+                                            <a href="/about/people/governors" class="nav-primary__sublist-link">
+                                                Governors
+                                            </a>
+                                        </li>
+                                        <li class="nav-primary__sublist-item">
+                                            <a href="/about/people/monetary-policy-committee" class="nav-primary__sublist-link">
+                                                Monetary Policy Committee
+                                            </a>
+                                        </li>
+                                        <li class="nav-primary__sublist-item">
+                                            <a href="/about/people/prudential-regulation-committee" class="nav-primary__sublist-link">
+                                                Prudential Regulation Committee
+                                            </a>
+                                        </li>
+                            </ul>
+                    </li>
+				</ul>
+		</li>
+        <li class="nav-primary__list-item nav-primary__list-item--has-children" data-nav-has-children="">
+
+            <a href="/news" class="nav-primary__link">
+                <span>News and publications</span>
+            </a>
+				<button class="nav-primary__dropdown-toggle" aria-expanded="false">
+					<span class="visually-hidden">Open News and publications sub menu</span>
+			    </button>
+				<ul class="nav-primary__sublist" aria-hidden="true">
+					<li class="nav-primary__sublist-item nav-primary__sublist-item--back">
+						<a href="#" class="nav-primary__sublist-link" data-nav-back="">
+							Back <span class="visually-hidden">to main menu</span>
+						</a>
+					</li>
+                    <li class="nav-primary__sublist-item">
+                        <a href="/news/events" class="nav-primary__sublist-link">
+                                Events
+                        </a>
+                    </li>
+                    <li class="nav-primary__sublist-item">
+                        <a href="/news/news" class="nav-primary__sublist-link">
+                                News and minutes
+                        </a>
+                    </li>
+                    <li class="nav-primary__sublist-item">
+                        <a href="/news/prudential-regulation" class="nav-primary__sublist-link">
+                                Prudential regulation publications
+                        </a>
+                    </li>
+                    <li class="nav-primary__sublist-item">
+                        <a href="/news/publications" class="nav-primary__sublist-link">
+                                Publications
+                        </a>
+                    </li>
+                    <li class="nav-primary__sublist-item">
+                        <a href="/news/speeches" class="nav-primary__sublist-link">
+                                Speeches
+                        </a>
+                    </li>
+                    <li class="nav-primary__sublist-item">
+                        <a href="/news/statistics" class="nav-primary__sublist-link">
+                                Statistical releases
+                        </a>
+                    </li>
+                    <li class="nav-primary__sublist-item">
+                        <a href="/news/upcoming" class="nav-primary__sublist-link">
+                                Upcoming
+                        </a>
+                    </li>
+				</ul>
+		</li>
+        <li class="nav-primary__list-item">
+
+            <a href="/museum" class="nav-primary__link">
+                <span>Museum</span>
+            </a>
+		</li>
+        <li class="nav-primary__list-item">
+
+            <a href="/contact" class="nav-primary__link">
+                <span>Contact</span>
+            </a>
+		</li>
+
+
+                        
+                            <li class="nav-primary__list-item">
+                                
+
+<script>
+	var cludo_engineId = 9479; 
+	var cludo_language = 'en'; 
+	var cludo_searchUrl = 'https://www.bankofengland.co.uk/search'; 
+</script>
+<div class="search-widget ">
+    <form class="" id="cludo-search-form">
+        <div class="search-widget-fields">
+            <label for="clu-q" class="label-hidden">Search</label>
+            <input tabindex="0" onkeyup="removeErrorMessage(event)" type="search" name="q" id="clu-q" placeholder="Search the Bank of England" data-placeholder="Search the Bank of England" data-empty="Search the Bank of England" class="search-widget-field" value="" autocomplete="off">
+            <div tabindex="0" role="button" id="clearInput" aria-label="Clear all search text"></div>
+            <input tabindex="0" type="submit" class="search-widget-btn" id="searchBtn" value="submit search">
+        </div>
+    </form>
+
+    <input tabindex="0" type="submit" class="search-widget-btn search-widget-btn--overlay" id="searchBtn-nosearch" onclick="giveErrorIfEmpty()" value="submit search">
+
+    <div role="alert" class="search-widget-error" id="search-error"><p>Nothing searched for. Please enter a search term.</p></div>
+</div>
+                            </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+</header>
+
+		<main class="main" id="main-content" role="main">
+			
+
+ 
+
+
+<section class="page-banner">
+    <div class="page-banner__head">
+        <div class="container">
+            <div class="col9">
+                <nav aria-label="Breadcrumb">
+
+	<ol class="list-breadcrumbs">
+		<li class="list-breadcrumbs__item">
+			<a href="/" class="list-breadcrumbs__link">
+				Home
+			</a>
+		</li>
+		<li class="list-breadcrumbs__item">
+			<a href="/markets" class="list-breadcrumbs__link">
+				Markets
+			</a>
+		</li>
+		<li class="list-breadcrumbs__item">
+			<a href="/markets/bank-of-england-market-operations-guide" class="list-breadcrumbs__link">
+				Bank of England Market Operations Guide
+			</a>
+		</li>
+
+		<li class="list-breadcrumbs__item list-breadcrumbs__item--active" aria-current="page">
+			Results and usage data
+		</li>
+
+	</ol>
+</nav>
+
+
+				<h1 itemprop="name">Results and usage data</h1>
+            </div>
+        </div>
+
+    </div>
+    <div class="page-banner__body">
+        <div class="container">
+                <div class="col9 m-3_4">
+
+                        <div class="page-description" itemprop="description">       
+                            <span class="hero">Results and usage data for our facilities</span>
+                        </div>
+                </div>
+                            <div class="col3 m-1_4">
+                    
+                </div>
+
+        </div>
+    </div>
+
+</section>
+
+
+<section class="page-section  ">
+  <div class="container">
+     <div class="col12">
+      
+
+<div class="sub-links-wrap">
+    <h2 class="exclude-navigation">In this section</h2>
+        <ul class="sub-links">
+                <li class="sub-links-item"><a href="/markets/bank-of-england-market-operations-guide/our-objectives" class="sub-links-link">Bank of England Market Operations Guide: Our objectives</a></li>
+                <li class="sub-links-item"><a href="/markets/bank-of-england-market-operations-guide/our-tools" class="sub-links-link">Bank of England Market Operations Guide: Our tools</a></li>
+                <li class="sub-links-item"><a href="/markets/bank-of-england-market-operations-guide/information-for-applicants" class="sub-links-link">Information for applicants</a></li>
+                <li class="sub-links-item"><a href="/markets/bank-of-england-market-operations-guide/information-for-participants" class="sub-links-link">Information for participants</a></li>
+                <li class="sub-links-item"><a href="/markets/collateral-and-settlement" class="sub-links-link">Settlement and collateral management</a></li>
+                <li class="sub-links-item"><a href="/markets/bank-of-england-market-operations-guide/documentation" class="sub-links-link">Documentation</a></li>
+                <li class="sub-links-item"><a href="/markets/bank-of-england-market-operations-guide/consultations-and-other-information" class="sub-links-link">Consultations and other information</a></li>
+        </ul>
+</div>
+
+
+<div class="anchor-links-wrap" data-title="On this page" data-headertype="H2" data-pageeditor="False">
+
+<h2>On this page</h2><ul class="anchor-links"><li class="anchor-links-item"><a href="#" class="anchor-links-link">Participation in the Sterling Monetary Framework</a></li><li class="anchor-links-item"><a href="#" class="anchor-links-link">Operational Standing Facilities</a></li><li class="anchor-links-item"><a href="#" class="anchor-links-link">Short-Term Repo results</a></li><li class="anchor-links-item"><a href="#" class="anchor-links-link">Indexed Long-Term Repo results</a></li><li class="anchor-links-item"><a href="#" class="anchor-links-link">Discount Window Facility</a></li><li class="anchor-links-item"><a href="#" class="anchor-links-link">Contingent Term Repo Facility</a></li><li class="anchor-links-item"><a href="#" class="anchor-links-link">Liquidity Facility in Euros (LiFE)</a></li><li class="anchor-links-item"><a href="#" class="anchor-links-link">US Dollar repo operations</a></li><li class="anchor-links-item"><a href="#" class="anchor-links-link">Asset Purchase Facility - Gilt Operations</a></li><li class="anchor-links-item"><a href="#" class="anchor-links-link">Further information on Asset Purchase Facility (APF) operations&nbsp;&nbsp;</a></li><li class="anchor-links-item"><a href="#" class="anchor-links-link">Asset Purchase Facility (APF) Data Explained</a></li><li class="anchor-links-item"><a href="#" class="anchor-links-link">Term Funding Scheme with additional incentives for SMEs (TFSME)</a></li><li class="anchor-links-item"><a href="#" class="anchor-links-link">Alternative Liquidity Facility</a></li><li class="anchor-links-item"><a href="#" class="anchor-links-link">Historic facilities and schemes</a></li></ul></div>
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 
+<section class="page-section  ">
+  <div class="container">
+     <div class="col9">
+          <div class="content-block">
+        <div class="page-content page-carousel sc-df8368ce168d4cfc9d8b7479e34a2506" data-id="df8368ce168d4cfc9d8b7479e34a2506">
+            <h2>Participation in the Sterling Monetary Framework</h2>
+<p>The number of firms participating in the Sterling Monetary Framework (as at 19 March 2026) are:</p>
+<table role="presentation">
+    <tbody>
+        <tr>
+            <th>Sterling Monetary Framework</th>
+            <th>221</th>
+        </tr>
+        <tr>
+            <td>Reserves Accounts and Operational Standing Facilities</td>
+            <td>215</td>
+        </tr>
+        <tr>
+            <td>Open Market Operations</td>
+            <td>139</td>
+        </tr>
+        <tr>
+            <td>Discount Window Facility</td>
+            <td>
+            <p>170</p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+        </div>
+    </div>
+
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 
+<section class="page-section  ">
+  <div class="container">
+     <div class="col9">
+          <div class="content-block">
+        <div class="page-content page-carousel sc-14d7733c3b794bf78a539236f6d8efbb" data-id="14d7733c3b794bf78a539236f6d8efbb">
+            <h2>Operational Standing Facilities</h2>
+<p>We do not publish data on individual Operational Standing Facilities transactions. We publish <a href="https://www.bankofengland.co.uk/boeapps/database/index.asp?Travel=NIxSTxTDx&amp;levels=1&amp;XNotes=Y&amp;C=JOW&amp;C=JOY&amp;XNotes2=Y&amp;Nodes=X42685X42924X42925X42927&amp;SectionRequired=D&amp;HideNums=-1&amp;ExtraInfo=false&amp;G0Xtop.x=42&amp;G0Xtop.y=9" target="_blank">aggregate data on OSFs drawings<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a> on the third Wednesday of the following maintenance period on the Bank of England Database.</p>
+        </div>
+    </div>
+
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 
+<section class="page-section  ">
+  <div class="container">
+     <div class="col9">
+      
+
+	<div class="content-block">
+			<h2>Short-Term Repo results</h2>
+				<ul class="list-links">
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/other-market-operations/short-term-repo-omos-by-operation.xlsx" class="list-links__link icon-download">Short-Term Repo OMOs by operation<span> (XLSX 0.1MB)</span></a></li>
+		</ul>
+	</div>
+
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 
+<section class="page-section  ">
+  <div class="container">
+     <div class="col9">
+      
+
+	<div class="content-block">
+			<h2>Indexed Long-Term Repo results</h2>
+				<ul class="list-links">
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/sterling-monetary-framework/indexed-long-term-repo-omos-by-operation.xlsx" class="list-links__link icon-download">Indexed Long-Term Repo OMOs by operation<span> (XLSX 1.4MB)</span></a></li>
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/sterling-monetary-framework/indexed-long-term-repo-omos-by-operation-jun-2010-jan-2014.xls" class="list-links__link icon-download">Indexed Long-Term Repo OMOs by operation (Jun-10 - Jan-14)<span> (XLS 0.1MB)</span></a></li>
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/sterling-monetary-framework/long-term-repo-omos-by-operation.xls" class="list-links__link icon-download">Long-Term Repo OMOs by operation<span> (XLS 0.1MB)</span></a></li>
+		</ul>
+	</div>
+
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 
+<section class="page-section  ">
+  <div class="container">
+     <div class="col9">
+          <div class="content-block">
+        <div class="page-content page-carousel sc-decefbc7d38b4326ba37bdbf92422b9c" data-id="decefbc7d38b4326ba37bdbf92422b9c">
+            <h2>Discount Window Facility</h2>
+<p>We do not publish data on individual transactions within the Discount Window Facility. We update <a href="https://www.bankofengland.co.uk/boeapps/database/index.asp?Travel=NIxSTxTDx&amp;levels=2&amp;XNotes=Y&amp;XNotes2=Y&amp;Nodes=&amp;SectionRequired=D&amp;HideNums=-1&amp;ExtraInfo=false&amp;A50087XNode50087.x=4&amp;A50087XNode50087.y=7" target="_blank">aggregate data on DWF drawings<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a> on the first Tuesday following the final working day of the calendar quarter, five quarters ahead.</p>
+        </div>
+    </div>
+
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 
+<section class="page-section  ">
+  <div class="container">
+     <div class="col9">
+      
+
+	<div class="content-block">
+			<h2>Contingent Term Repo Facility</h2>
+				<ul class="list-links">
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/sterling-monetary-framework/contingent-term-repo-operations-results.xlsx" class="list-links__link icon-download">Contingent Term Repo Facility results<span> (XLSX 0.1MB)</span></a></li>
+		</ul>
+	</div>
+
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 
+<section class="page-section  ">
+  <div class="container">
+     <div class="col9">
+      
+
+	<div class="content-block">
+			<h2>Liquidity Facility in Euros (LiFE)</h2>
+				<ul class="list-links">
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/other-market-operations/euro-repo-operational-results.xlsx" class="list-links__link icon-download">Time series date on the results of the Euro repo operations<span> (XLSX 0.1MB)</span></a></li>
+		</ul>
+	</div>
+
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 
+<section class="page-section  ">
+  <div class="container">
+     <div class="col9">
+      
+
+	<div class="content-block">
+			<h2>US Dollar repo operations</h2>
+				<ul class="list-links">
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/other-market-operations/us-dollar-repo-operational-results.xlsx" class="list-links__link icon-download">Time series data on the results of the US Dollar repo operations<span> (XLSX 0.1MB)</span></a></li>
+		</ul>
+	</div>
+
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 
+<section class="page-section  ">
+  <div class="container">
+     <div class="col9">
+          <div class="content-block">
+        <div class="page-content page-carousel sc-b1796d6f87404b509ffe86f10e48b34e" data-id="b1796d6f87404b509ffe86f10e48b34e">
+            <a name="apfgilt"></a>
+<h2>Asset Purchase Facility - Gilt Operations</h2>
+        </div>
+    </div>
+
+ </div>
+ 
+ <div class="col12">
+      <div class="featured-stat">
+	<h2 class="stat-intro exclude-navigation">
+		Current stock of gilts
+		<span class="stat-figure">£527,899 million</span>
+	</h2>
+    <p class="stat-caption">Data as at close 15 April 2026, reported on a settlement date basis in initial purchase proceeds</p>
+</div>
+ </div>
+ 
+ <div class="col9">
+      
+
+	<div class="content-block">
+					<p>The headline figure above takes into account any sales and redemptions. We publish a more detailed breakdown of our sales operations, including nominal and sales proceeds, in the spreadsheet below. This data is reported on a trade date basis and updated following any gilt operation.</p>
+		<ul class="list-links">
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/asset-purchase-facility/gilt-purchase-operational-results.xlsx" class="list-links__link icon-download">Gilt purchase operational results<span> (XLSX 1.2MB)</span></a></li>
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/asset-purchase-facility/gilt-sales-time-series.xlsx" class="list-links__link icon-download">Gilt sales operational results<span> (XLSX 0.8MB)</span></a></li>
+		</ul>
+	</div>
+
+
+	<div class="content-block">
+					<div class="content-block">We also publish data on gilt maturities and the overall maturity profile of the stock of gilts held in the APF, in terms of initial purchase proceeds, in the spreadsheet below:</div>
+		<ul class="list-links">
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/asset-purchase-facility/table-for-website.xlsx" class="list-links__link icon-download">Maturity profile of the stock of gilts held in the APF – Table<span> (XLSX 0.7MB)</span></a></li>
+		</ul>
+			<div class="content-block"><p><span style="color: black; background: white;">This profile is usually updated on Thursdays at 3pm when an APF operation has occurred in the preceding week and/or a gilt from the portfolio has reached maturity.</span></p></div>
+	</div>
+
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 
+<section class="page-section  ">
+  <div class="container">
+     <div class="col9">
+          <div class="content-block">
+        <div class="page-content page-carousel sc-ca9da1f2d1bf442ab30a7c065ec5d44d" data-id="ca9da1f2d1bf442ab30a7c065ec5d44d">
+            <h2>Further information on Asset Purchase Facility (APF) operations&nbsp;&nbsp;</h2>
+<h3>Cash transfers between the APF and HMT</h3>
+<p>The APF is operated via a subsidiary of the Bank of England known as the Bank of England Asset Purchase Facility Fund (BEAPFF) that is indemnified by HMT. BEAPFF receives interest on the gilts it holds (and corporate bonds it previously held), which were purchased using a loan from the Bank. Interest income is used to pay administrative costs, and interest on the loan. The net balance is transferred between BEAPFF and HMT every quarter. More detail about this process can be found in our <a href="/quarterly-bulletin/2022/2022-q1">Quarterly Bulletin article published in May 2022</a>&nbsp;(Box D), and in the following document:</p>
+<ul class="list-links">
+    <li class="list-links__item">               <a class="list-links__link icon-download" href="/-/media/boe/files/markets/asset-purchase-facility/cash-transfers.pdf" target="_blank">Cash transfers between BEAPFF and HMT <span>(pdf)</span><span class="visually-hidden"> Opens in a new window</span></a></li>
+</ul>
+<h3>Lending of gilts bought in APF Gilt Purchase Operations</h3>
+<p>We have agreed that we will make a small proportion of the gilts purchased available to the <a rel="noopener noreferrer" href="http://www.dmo.gov.uk/" target="_blank">UK Debt Management Office (DMO)<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a> for on-lending to the market through the DMO’s normal repo market activity. <a href="/-/media/boe/files/markets/asset-purchase-facility/joint-bank-dmo-statement-on-gilt-lending.pdf" target="_blank">We issued a joint statement<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a>&nbsp;on this in 2009.</p>
+        </div>
+    </div>
+
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 
+<section class="page-section  ">
+  <div class="container">
+     <div class="col9">
+          <div class="content-block">
+        <div class="page-content page-carousel sc-69a20f93edfe4a7d8493d0b9af36e9af" data-id="69a20f93edfe4a7d8493d0b9af36e9af">
+            <h2>Asset Purchase Facility (APF) Data Explained</h2>
+The Asset Purchase Facility (APF) is a subsidiary of the Bank that carries out the Bank’s quantitative easing program – further information on quantitative easing can be found in this <a href="/quarterly-bulletin/2022/2022-q1/qe-at-the-bank-of-england-a-perspective-on-its-functioning-and-effectiveness">2022 Q1 Quarterly Bulletin</a>. The below sections are designed to provide transparency and clarity on the data we publish regarding the APF’s operations.&nbsp;
+        </div>
+    </div>
+
+
+<ul class="accordion ">
+                    <li id="item-0">
+                        <div class="accordion-head">
+                            <h3>
+                            <button class="accordion-button" aria-controls="content-item-0" aria-expanded="false">
+                                What are the main categories of APF data?<span class="accordion-toggle"></span>
+                            </button>
+                            </h3>
+                        </div>
+                        <div class="accordion-content" id="content-item-0" aria-hidden="true">
+							<p>There are three main categories of published data associated with APF purchases and sales:</p>
+<table>
+    <tbody>
+        <tr>
+            <th>&nbsp;Data category
+            </th>
+            <th>Definition
+            </th>
+        </tr>
+        <tr>
+            <td>Nominal</td>
+            <td>The ‘face value’ of the asset, representing the amount that will be repaid upon maturity. The nominal amount is not necessarily the same as the cost of the asset if purchased at any point in its lifetime. The nominal is the amount of money the holder will receive at maturity.<br>
+            </td>
+        </tr>
+        <tr>
+            <td>Initial Purchase Proceeds</td>
+            <td>The amount initially paid by the APF when purchasing the asset. It is equal to the amount of central bank reserves created by the Bank to fund the underlying loan which in turn is used to make the asset purchase.<br>
+            </td>
+        </tr>
+        <tr>
+            <td>Sales Proceeds</td>
+            <td>The amount of money paid to the APF in exchange for the asset when the APF is selling assets.<br>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<p>During periods of asset purchases, data in relation to asset purchase operations were expressed in initial purchase proceeds. This is the amount the APF paid to purchase the relevant asset.&nbsp;</p>
+<p>During periods of asset sales, data in relation to asset sales operations are expressed in sales proceeds. This is the amount market participants have paid to the APF to buy the relevant asset offered for sale.&nbsp;</p>
+<p>When monitoring the progress of APF unwind, the initial purchase proceeds and sales proceeds are likely to differ for any given asset. This is due to changes in the market value of gilts over time. Initial purchase proceeds are equal to the value of central bank reserves that will ultimately be extinguished by unwinding the APF.</p>
+
+	                        
+                        </div>
+                    </li>
+                    <li id="item-1">
+                        <div class="accordion-head">
+                            <h3>
+                            <button class="accordion-button" aria-controls="content-item-1" aria-expanded="false">
+                                Where do we provide APF data?<span class="accordion-toggle"></span>
+                            </button>
+                            </h3>
+                        </div>
+                        <div class="accordion-content" id="content-item-1" aria-hidden="true">
+							<p>There are two main sets of data published by the Bank in relation to the APF:</p>
+<h3>The results of APF purchase and sale operations</h3>
+<p>These are updated after each asset sales operation to show sales proceeds and nominal data. Initial purchase proceeds and nominal data is also available for past asset purchase operations.&nbsp;</p>
+<p>The APF’s <a href="/-/media/boe/files/markets/asset-purchase-facility/gilt-purchase-operational-results.xlsx">gilt purchase operational results</a> include total allocation in both initial purchase proceeds and nominal figures in columns F and G respectively. The <a href="/-/media/boe/files/markets/asset-purchase-facility/gilt-sales-time-series.xlsx">gilt sales operational results</a> include total allocation in both sales proceeds and nominal figures in columns G and H respectively.</p>
+<h3>The ‘current stock of holdings’ within the APF</h3>
+<p>The latest stock of holdings are published via the Bank’s online interactive database, providing the overall value of assets held within the APF for both <a rel="noopener noreferrer" href="https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?Travel=NIxSTxTDxSUx&amp;FromSeries=1&amp;ToSeries=50&amp;DAT=RNG&amp;FD=1&amp;FM=Jan&amp;FY=2013&amp;TD=2&amp;TM=Aug&amp;TY=2023&amp;FNY=&amp;CSVF=TT&amp;html.x=96&amp;html.y=61&amp;C=JPZ&amp;Filter=N" target="_blank">gilts<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a> and <a rel="noopener noreferrer" href="https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?Travel=NIxSTxTDxSUx&amp;FromSeries=1&amp;ToSeries=50&amp;DAT=RNG&amp;FD=1&amp;FM=Jan&amp;FY=2013&amp;TD=2&amp;TM=Aug&amp;TY=2023&amp;FNY=&amp;CSVF=TT&amp;html.x=101&amp;html.y=39&amp;C=QMW&amp;Filter=N" target="_blank">corporate<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a> bonds.</p>
+<h4>What does ‘current stock of holdings’ mean?</h4>
+<p>Each Thursday, the Bank publishes updated stock of holdings figures in initial purchase proceeds. This figure represents the sum of assets purchased, minus any maturities, redemptions or sales to date. It is reported on a settlement date basis as of close of business the previous working day (usually a Wednesday).</p>
+<p>The stock of holdings is a critical data point for the APF, acting as the primary way APF sales targets are set by the MPC. For example,&nbsp;<a href="/monetary-policy-summary-and-minutes/2023/september-2023">in September 2023 the MPC agreed</a>&nbsp;that the stock of UK government bond purchases should be reduced by £100 billion over the 12-month period from October 2023 to September 2024.&nbsp;</p>
+<p><strong>Diagram 1:</strong> Stylised calculation of APF stock of holdings figures.</p>
+
+	                        
+<div class="figure">
+    <figure class="nocaption">
+<img src="/-/media/boe/images/markets/diagram1.jpg?h=641&amp;iar=0&amp;w=890&amp;hash=B8247A68AC57D6D5399A734577E14F83" alt="" width="890" height="641" title="Diagram 1- APF explainer">    </figure>
+</div>    <div class="content-block">
+        <div class="page-content page-carousel sc-78b1d4709cb843a1b70ed8f92681ed99" data-id="78b1d4709cb843a1b70ed8f92681ed99">
+            <p><strong>Please Note:</strong> In Diagram 1 above, the ‘maturities’ and ‘sales’ boxes reflect the initial purchase proceeds of that asset (the amount of reserves initially created to fund the purchase of the asset which is maturing or has been sold) and the stock of holdings figure will reduce by this amount. They do not reflect either the cash paid to the APF at the point of sale or upon maturity of an asset. As the size of the APF’s purchases were always measured in the amount of money used during the period of asset purchases, both sales and maturities must be measured in the same way using initial purchase proceeds.</p>
+<h4>Results and Usage – current stock of holdings</h4>
+<p>  This page contains the <a href="/markets/bank-of-england-market-operations-guide/results-and-usage-data#apfgilt">stocks of holdings figures</a>&nbsp;for gilts as shown above in the blue banner. These are updated weekly and are in initial purchase proceeds.  </p>
+<h4>Bank of England database – current stock of holdings</h4>
+<p>  The Bank also publishes the following data timeseries on the current stock of assets within the APF on a weekly basis:</p>
+<table>
+    <tbody>
+        <tr>
+            <th>Gilts
+            </th>
+            <th>Corporate Bonds
+            </th>
+            <th>Total assets within the APF (Gilts + CB)
+            </th>
+        </tr>
+        <tr>
+            <td><a rel="noopener noreferrer" href="https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?Travel=NIxSTxTDxSUx&amp;FromSeries=1&amp;ToSeries=50&amp;DAT=RNG&amp;FD=1&amp;FM=Jan&amp;FY=2013&amp;TD=2&amp;TM=Aug&amp;TY=2023&amp;FNY=&amp;CSVF=TT&amp;html.x=96&amp;html.y=61&amp;C=JPZ&amp;Filter=N" target="_blank">Gilts initial purchase proceeds<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a>&nbsp;</td>
+            <td><a rel="noopener noreferrer" href="https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?Travel=NIxSTxTDxSUx&amp;FromSeries=1&amp;ToSeries=50&amp;DAT=RNG&amp;FD=1&amp;FM=Jan&amp;FY=2013&amp;TD=2&amp;TM=Aug&amp;TY=2023&amp;FNY=&amp;CSVF=TT&amp;html.x=101&amp;html.y=39&amp;C=QMW&amp;Filter=N" target="_blank">CB initial purchase proceeds<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a></td>
+            <td><a rel="noopener noreferrer" href="https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?Travel=NIxSTxTDxSUx&amp;FromSeries=1&amp;ToSeries=50&amp;DAT=RNG&amp;FD=1&amp;FM=Jan&amp;FY=2013&amp;TD=2&amp;TM=Aug&amp;TY=2023&amp;FNY=&amp;CSVF=TT&amp;html.x=169&amp;html.y=39&amp;C=JS1&amp;Filter=N" target="_blank">Total assets initial purchase proceeds<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a></td>
+        </tr>
+        <tr>
+            <td><a rel="noopener noreferrer" href="https://www.bankofengland.co.uk/-/media/boe/files/markets/asset-purchase-facility/table-for-website.xlsx" target="_blank">Gilts Nominal<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a>&nbsp;<sup>1</sup></td>
+            <td><a rel="noopener noreferrer" href="https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?Travel=NIxSTxTDxSUx&amp;FromSeries=1&amp;ToSeries=50&amp;DAT=RNG&amp;FD=1&amp;FM=Jan&amp;FY=2013&amp;TD=2&amp;TM=Aug&amp;TY=2023&amp;FNY=&amp;CSVF=TT&amp;html.x=216&amp;html.y=36&amp;C=UN8&amp;Filter=N" target="_blank">CB Nominal<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a></td>
+            <td>&nbsp;
+            </td>
+        </tr>
+    </tbody>
+</table>
+<p><strong>Please note: </strong>Any ‘stock of holdings’ figure can only be given in either initial purchase proceeds or in nominal figures. It cannot be represented in sales proceeds as the total portfolio has not been unwound. </p>
+<p> Any disparities between the purchase proceeds and sales/maturity proceeds of any APF asset will be reconciled in accordance with the APF indemnity. For further information on <a href="/-/media/boe/files/markets/asset-purchase-facility/cash-transfers.pdf" target="_blank">cash transfers between the APF and HM Treasury<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a>.</p>
+<p>     [1] The nominal value of gilts in the APF can be found in column C of this spreadsheet.</p>
+        </div>
+    </div>
+
+                        </div>
+                    </li>
+                    <li id="item-2">
+                        <div class="accordion-head">
+                            <h3>
+                            <button class="accordion-button" aria-controls="content-item-2" aria-expanded="false">
+                                How do APF operations work?<span class="accordion-toggle"></span>
+                            </button>
+                            </h3>
+                        </div>
+                        <div class="accordion-content" id="content-item-2" aria-hidden="true">
+							<p><strong>Diagram 2:</strong> APF operations using the key definitions - stylised example of the lifecycle of APF gilt operations.</p>
+
+	                            <div class="content-block">
+        <div class="page-content page-carousel sc-3a411a96d7d240009c3e89c72b7f5dea" data-id="3a411a96d7d240009c3e89c72b7f5dea">
+            <p>The diagram below shows the full cycle of APF operations, highlighting where the above definitions fit in. All figures used in the diagram are purely for illustrative purposes.</p>
+        </div>
+    </div>
+
+<div class="figure">
+    <figure class="nocaption">
+<img src="/-/media/boe/images/markets/diagram2.jpg?h=1827&amp;iar=0&amp;w=1404&amp;hash=27ECCD139829DA24AFC0FDBA7DAA2856" alt="" width="1404" height="1827" title="Diagram 2 - APF explainer">    </figure>
+</div>
+                        </div>
+                    </li>
+</ul>
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 
+<section class="page-section  ">
+  <div class="container">
+     <div class="col9">
+          <div class="content-block">
+        <div class="page-content page-carousel sc-ba9e1203d8334f83ba29140c5f63d91d" data-id="ba9e1203d8334f83ba29140c5f63d91d">
+            <h2>Term Funding Scheme with additional incentives for SMEs (TFSME)</h2>
+        </div>
+    </div>
+
+ </div>
+ 
+ <div class="col12">
+      <div class="featured-stat">
+	<h2 class="stat-intro exclude-navigation">
+		Current loans made through the Term Funding Scheme with additional incentives for SMEs
+		<span class="stat-figure">£41,894 million</span>
+	</h2>
+    <p class="stat-caption">Data as at close 15 April 2026</p>
+</div>
+ </div>
+ 
+ <div class="col9">
+          <div class="content-block">
+        <div class="page-content page-carousel sc-9accecf4c3034e13a10226ee2e09306e" data-id="9accecf4c3034e13a10226ee2e09306e">
+            <p>The Bank will publish on this page quarterly data showing, for each group participating in the TFSME, the amount borrowed from the Scheme and the net quarterly flows of lending to UK households and firms. The first publication on 4 June 2020 will show lending data only. This will include participants’ base stock of lending as of end-December 2019, and Q1 net quarterly flows of lending for participants who have had this data certified by end-May.</p>
+<p>Quarterly provisional publication dates for 2025 are set out in the table below.</p>
+<table border="0" cellspacing="0" cellpadding="0">
+    <tbody>
+        <tr>
+            <th width="312" valign="top">
+            <p>Publication date</p>
+            </th>
+            <th width="312" valign="top">
+            <p>Period covered (up to)</p>
+            </th>
+        </tr>
+        <tr>
+            <td valign="top" style="width: 312px;">
+            <p><span>12 March 2026</span></p>
+            </td>
+            <td valign="top" style="width: 312px;">
+            <p>Q4 2025</p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" style="width: 312px;">
+            <p>11 June 2026</p>
+            </td>
+            <td valign="top" style="width: 312px;">
+            <p>Q1 2026</p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" style="width: 312px;">
+            <p>10 September 2026</p>
+            </td>
+            <td valign="top" style="width: 312px;">
+            <p>Q2 2026</p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top" style="width: 312px;">
+            <p>10 December 2026</p>
+            </td>
+            <td valign="top" style="width: 312px;">
+            <p>Q3 2026</p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+        </div>
+    </div>
+
+
+<ul class="accordion ">
+                    <li id="item-3">
+                        <div class="accordion-head">
+                            <h3>
+                            <button class="accordion-button" aria-controls="content-item-3" aria-expanded="false">
+                                Latest TFSME data<span class="accordion-toggle"></span>
+                            </button>
+                            </h3>
+                        </div>
+                        <div class="accordion-content" id="content-item-3" aria-hidden="true">
+							<!-- Start HTML Snippet-->
+<div class="content-block">
+<div class="page-content page-carousel sc-undefined" id="content">
+<div id="output">
+<table class="table table--small">
+    <thead>
+        <tr>
+            <th rowspan="2">
+            <p>TFSME Group</p>
+            </th>
+            <th>
+            <p>Quarterly net TFSME drawings (drawings less repayments) (£mn)</p>
+            </th>
+            <th>
+            <p>Aggregate outstanding TFSME drawings as at 31/12/2025 (£mn)</p>
+            </th>
+        </tr>
+        <tr>
+            <th>
+            <p>Q4 2025</p>
+            </th>
+            <th>
+            <p><strong>     £mn</strong></p>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+            <p>TOTAL</p>
+            </td>
+            <td>
+            <p>                                                     (30,339)</p>
+            </td>
+            <td>
+            <p>                                              41,894 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>AIB Group (UK)</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Aldermore</p>
+            </td>
+            <td>
+            <p>                                                          (265)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Allica Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Arbuthnot Latham</p>
+            </td>
+            <td>
+            <p>                                                          (137)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Atom Bank</p>
+            </td>
+            <td>
+            <p>                                                          (114)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Bank of Ireland *</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                    230 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Barclays (NRFB)</p>
+            </td>
+            <td>
+            <p>                                                       (3,350)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Barclays (RFB)</p>
+            </td>
+            <td>
+            <p>                                                       (5,000)</p>
+            </td>
+            <td>
+            <p>                                              10,000 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>BNP Paribas</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Buckinghamshire Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Cambridge &amp; Counties Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Cambridge Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Chorley &amp; District Building Society</p>
+            </td>
+            <td>
+            <p>                                                               (3)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Close Brothers</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Co-operative</p>
+            </td>
+            <td>
+            <p>                                                          (743)</p>
+            </td>
+            <td>
+            <p>                                                    261 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Coventry Building Society</p>
+            </td>
+            <td>
+            <p>                                                          (750)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Cumberland Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Cynergy Bank</p>
+            </td>
+            <td>
+            <p>                                                             (55)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Darlington Building Society</p>
+            </td>
+            <td>
+            <p>                                                             (10)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Dudley Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Furness Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Habib Bank Zurich</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Hampshire Trust Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Hinckley &amp; Rugby Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>HSBC (RFB)</p>
+            </td>
+            <td>
+            <p>                                                       (3,040)</p>
+            </td>
+            <td>
+            <p>                                                6,760 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Investec Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                        3 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Julian Hodge Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Leeds Building Society</p>
+            </td>
+            <td>
+            <p>                                                          (255)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Leek United Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Lloyds Banking Group (RFB)</p>
+            </td>
+            <td>
+            <p>                                                       (7,891)</p>
+            </td>
+            <td>
+            <p>                                                8,832 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Mansfield Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Market Harborough Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Marsden Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Melton Mowbray Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Metro Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                    400 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Monmouthshire Building Society</p>
+            </td>
+            <td>
+            <p>                                                             (15)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>National Counties Building Society</p>
+            </td>
+            <td>
+            <p>                                                             (10)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Nationwide Building Society *</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Natwest (RFB)</p>
+            </td>
+            <td>
+            <p>                                                       (3,800)</p>
+            </td>
+            <td>
+            <p>                                                8,200 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Newbury Building Society</p>
+            </td>
+            <td>
+            <p>                                                               (8)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Newcastle Building Society</p>
+            </td>
+            <td>
+            <p>                                                             (40)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Northern Bank </p>
+            </td>
+            <td>
+            <p>                                                             (86)</p>
+            </td>
+            <td>
+            <p>                                                    265 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Nottingham Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>OakNorth Bank</p>
+            </td>
+            <td>
+            <p>                                                          (200)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>OneSavings Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Paragon Bank</p>
+            </td>
+            <td>
+            <p>                                                          (245)</p>
+            </td>
+            <td>
+            <p>                                                        5 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>PCF Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Principality Building Society</p>
+            </td>
+            <td>
+            <p>                                                          (300)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Progressive Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>RCI Bank UK</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Redwood Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Saffron Building Society</p>
+            </td>
+            <td>
+            <p>                                                             (36)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Sainsbury's Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Santander (NRFB)</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Santander (RFB)</p>
+            </td>
+            <td>
+            <p>                                                       (3,500)</p>
+            </td>
+            <td>
+            <p>                                                3,900 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Scottish Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Secure Trust Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Shawbrook Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Skipton Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Starling Bank</p>
+            </td>
+            <td>
+            <p>                                                          (250)</p>
+            </td>
+            <td>
+            <p>                                                1,550 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Suffolk Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Tandem Bank </p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Teachers Building Society</p>
+            </td>
+            <td>
+            <p>                                                             (12)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Tesco Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Tipton &amp; Coseley Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>TSB Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                    588 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>United Trust Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Vanquis Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Virgin Money</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                    900 </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Wesleyan Bank</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>West Bromwich Building Society</p>
+            </td>
+            <td>
+            <p>                                                          (130)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Yorkshire Building Society</p>
+            </td>
+            <td>
+            <p>                                                                -   </p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            <p>Zopa Bank</p>
+            </td>
+            <td>
+            <p>                                                             (96)</p>
+            </td>
+            <td>
+            <p>                                                       -   </p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- End HTML Snippet -->
+
+	                        
+                        </div>
+                    </li>
+</ul>
+
+	<div class="content-block">
+				<ul class="list-links">
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/term-funding-scheme-sme/tfsme-data.xlsx" class="list-links__link icon-download">TFSME more detailed data<span> (XLSX 0.1MB)</span></a></li>
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/term-funding-scheme-sme/tfsme-data-for-previous-quarter.xlsx" class="list-links__link icon-download">TFSME data for the previous quarter<span> (XLSX 0.1MB)</span></a></li>
+		</ul>
+	</div>
+
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 
+<section class="page-section  ">
+  <div class="container">
+     <div class="col9">
+          <div class="content-block">
+        <div class="page-content page-carousel sc-fcbadb56727f431ba3c5a996437bc437" data-id="fcbadb56727f431ba3c5a996437bc437">
+            <h2>Alternative Liquidity Facility</h2>
+<p>We do not publish data on individual transactions within the Alternative Liquidity Facility. We update monthly average aggregate data on ALF usage each month, with a one-quarter delay.</p>
+<p><a href="https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?Travel=NIxSUx&amp;FromSeries=1&amp;ToSeries=50&amp;DAT=RNG&amp;FD=1&amp;FM=Jan&amp;FY=2012&amp;TD=6&amp;TM=Dec&amp;TY=2022&amp;FNY=&amp;CSVF=TT&amp;html.x=113&amp;html.y=39&amp;C=UMZ&amp;Filter=N" class="btn btn-cta btn-lg icon-link-ext" target="_blank">Bank of England Database<span class="visually-hidden"> Opens in a new window</span></a></p>
+<p><span>We publish a list of the assets that form the composition of the ALF backing fund. This information is updated when there are changes to asset composition. </span></p>
+<p><a href="/-/media/boe/files/markets/benchmarks/alf-backing-fund-assets.pdf" class="btn btn-pubs btn-has-img btn-lg link-image" target="_blank">  <img alt="" src="/assets/img/icon-pdf.svg" width="40" height="44">ALF backing fund assets<span class="visually-hidden"> Opens in a new window</span></a></p>
+        </div>
+    </div>
+
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 
+<section class="page-section  ">
+  <div class="container">
+     <div class="col9">
+          <div class="content-block">
+        <div class="page-content page-carousel sc-13266e6e90d04089bec8fddd1b5745c5" data-id="13266e6e90d04089bec8fddd1b5745c5">
+            <h2>Historic facilities and schemes</h2>
+<h3>The Funding for Lending Scheme (FLS)</h3>
+<p>We launched the FLS in July 2012, during the euro area debt crisis. Further information on the facility can be found in the<a href="https://www.bankofengland.co.uk/markets/bank-of-england-market-operations-guide/our-tools#FLS"> Bank of England Market Operations Guide</a>, and scheme usage data in the <a rel="noopener noreferrer" href="https://www.bankofengland.co.uk/boeapps/database/index.asp?Travel=NIxSTxTDx&amp;levels=2&amp;XNotes=Y&amp;A89523XNode89523.x=14&amp;A89523XNode89523.y=11&amp;Nodes=&amp;SectionRequired=D&amp;HideNums=-1&amp;ExtraInfo=false#BM" target="_blank">Bank of England Database<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a>.</p>
+<p>A quarterly account of total outstanding FLS drawings by firm is available below:</p>
+<div>
+<ul class="list-links">
+    <li class="list-links__item">               <a class="list-links__link icon-download" href="/-/media/boe/files/markets/other-market-operations/fls-more-detailed-data.xlsx">FLS more detailed data (XLSX)</a></li>
+</ul>
+<h3>The Term Funding Scheme (TFS)</h3>
+<p>We introduced TFS in August 2016, aiming to reinforce the pass through of the cut in Bank Rate at that time to the interest rates faced by households and companies in the wider market. Further information on the facility can be found in the&nbsp;<a href="https://www.bankofengland.co.uk/markets/bank-of-england-market-operations-guide/our-tools#TFS">Bank of England Market Operations Guide</a>, and scheme usage data in the <a rel="noopener noreferrer" href="https://www.bankofengland.co.uk/boeapps/database/index.asp?Travel=NIxSTxTDx&amp;levels=2&amp;XNotes=Y&amp;A85964XNode85964.x=13&amp;A85964XNode85964.y=12&amp;Nodes=&amp;SectionRequired=D&amp;HideNums=-1&amp;ExtraInfo=false#BM" target="_blank">Bank of England Database<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a>.</p>
+<p>A quarterly account of total outstanding TFS drawings by firm is available below:</p>
+<ul class="list-links">
+    <li class="list-links__item">               <a class="list-links__link icon-download" href="/-/media/boe/files/markets/other-market-operations/tfs-more-detailed-data.xlsx">TFS more detailed data (XLSX)</a></li>
+</ul>
+<h3>The Covid Corporate Financing Facility (CCFF)</h3>
+<p>In conjunction with HM Treasury, we launched CCFF in March 2020, during the Covid-19 crisis. Further information on the facility can be found in the&nbsp;<a href="https://www.bankofengland.co.uk/markets/bank-of-england-market-operations-guide/our-tools#CCFF">Bank of England Market Operations Guide</a>, and facility usage data in the <a rel="noopener noreferrer" href="https://www.bankofengland.co.uk/boeapps/database/index.asp?Travel=NIxSTxTDx&amp;levels=2&amp;XNotes=Y&amp;A89421XNode89421.x=6&amp;A89421XNode89421.y=5&amp;Nodes=&amp;SectionRequired=D&amp;HideNums=-1&amp;ExtraInfo=false#BM" target="_blank">Bank of England Database<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a>.</p>
+<p>A firm-level, weekly account of outstanding commercial paper held by the CCFF is available below:</p>
+<ul class="list-links">
+    <li class="list-links__item">               <a class="list-links__link icon-download" href="/-/media/boe/files/markets/other-market-operations/ccff-more-detailed-data.xlsx" id="CCFF more detailed data (XLSX)">CCFF more detailed data (XLSX)</a></li>
+</ul>
+<p>Additional information on operations, facilities and schemes that have been closed or suspended is available via the <a href="/statistics/tables">Bank of England Database</a>&nbsp;and the <a rel="noopener noreferrer" href="https://webarchive.nationalarchives.gov.uk/ukgwa/*/https:/www.bankofengland.co.uk/" target="_blank">National Archives<span class="visually-hidden"> Opens in a new window</span><span class="icon-external"></span></a>.</p>
+<p>&nbsp;</p>
+</div>
+        </div>
+    </div>
+
+ </div>
+ 
+ <div class="col9">
+      
+
+	<div class="content-block">
+			<h3>Asset purchase facility – financial stability gilt portfolio</h3>
+					<div class="content-block"><p>The Bank carried out a series of temporary and targeted purchases of UK government bonds between 28 September and 14 October 2022, in line with its financial stability objective.&nbsp;Further information is provided in Historic Facilities section of our <a href="/markets/bank-of-england-market-operations-guide/our-tools">Market Operations Guide</a>. &nbsp; &nbsp;</p>
+<h4><strong>Gilt Purchases</strong></h4>
+<p>Data on the value of each of the bonds bought under the Bank's temporary financial stability gilt purchases is published here:</p></div>
+		<ul class="list-links">
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/other-market-operations/long-dated-uk-government-bond-purchase-time-series.xlsx" class="list-links__link icon-download">Long-dated Gilt purchase operational results<span> (XLSX 0.1MB)</span></a></li>
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/other-market-operations/index-linked-gilt-purchase-results.xlsx" class="list-links__link icon-download">Index-linked gilt purchase operational results<span> (XLSX 0.1MB)</span></a></li>
+		</ul>
+	</div>
+
+
+	<div class="content-block">
+					<div class="content-block"><h4><strong>Gilt Sales</strong></h4>
+<p>
+A detailed breakdown of the results of these gilt sales, including in nominal and sales proceeds terms, is provided in the spreadsheet below. This data is reported on a trade date basis.</p></div>
+		<ul class="list-links">
+						<li class="list-links__item"><a href="/-/media/boe/files/markets/asset-purchase-facility/finanical-stability-gilt-sales-time-series.xlsx" class="list-links__link icon-download">Financial stability gilt portfolio sales results<span> (XLSX 0.5MB)</span></a></li>
+		</ul>
+	</div>
+    <div class="content-block">
+        <div class="page-content page-carousel sc-3215e52e076044c1bf723f1f4d1c01c9" data-id="3215e52e076044c1bf723f1f4d1c01c9">
+            <h3>Asset purchase facility – Corporate Bond Purchase Scheme</h3>
+<p>The <a href="/markets/market-notices/2023/june/apf-boe-concludes-corporate-bond-sales-programme-6-june-2023">Bank concluded planned sales of the Corporate Bond Purchase Scheme (CBPS) in June 2023</a>. Further information is provided in the Historic Facilities section of our <a href="/markets/bank-of-england-market-operations-guide/our-tools#chapter-10-5">Market Operations Guide</a>.&nbsp;</p>
+        </div>
+    </div>
+
+ </div>
+ 
+
+    <div class="clear"></div>
+</div>
+
+</section> 				<section class="page-section page-section--last">
+					<div class="container">
+						<div class="col12">
+							<p class="txtr">
+								<a class="scroll-to-top" href="#">Back to top</a>
+							</p>
+						</div>
+					</div>
+				</section>
+
+
+<section class="page-section-survey">
+    <div class="container">
+        <div class="col12">          
+			<div class="page-survey">
+				<div class="page-last-updated">This page was last updated 16 April 2026</div>
+								<div class="page-survey-survey">
+					
+						<iframe src="/forms/page-survey-page?path=%2fsitecore%2fcontent%2fBoE%2fHome%2fmarkets%2fbank-of-england-market-operations-guide%2fresults-and-usage-data&amp;id=pageSurveyd8877570fcdc4f6ba8a5130eafd66e0f" id="pageSurveyd8877570fcdc4f6ba8a5130eafd66e0f" frameborder="0" title="Page Survey" class="page-survey-iframe" style="height: 27px;"></iframe>
+				</div>
+			</div>
+        </div>
+    </div>
+</section>
+		</main>
+		<div class="clear"></div>
+		<footer class="global-footer" itemscope="" itemtype="http://schema.org/WPFooter">
+			<div class="container">
+	<div class="col3">
+		<div class="footer-social-bank">
+			<ul class="accordion" data-accordion-mobile="">
+				<li id="item-4">
+					<div class="accordion-head">
+						<h3 class="exclude-navigation">
+							<span class="display-lap-desk">Follow us</span>
+							<button class="accordion-button">
+								Follow us
+								<span class="accordion-toggle"></span>
+							</button>
+						</h3>
+					</div>
+					<div class="accordion-content">
+						
+
+<div class="footer-social-bank">
+    <ul class="social-links">
+            <li class="social-item">
+                    <a class="social-link " href="https://www.linkedin.com/company/bank-of-england/" target="_blank">
+                            <span class="icon-linkedin"></span>
+                        <span class="si-text">Connect with us on LinkedIn</span>
+                    <span class="visually-hidden"> Opens in a new window</span></a>
+			</li>
+            <li class="social-item">
+                    <a class="social-link " href="https://x.com/bankofengland" target="_blank">
+                            <span class="icon-twitter-bird"></span>
+                        <span class="si-text">Follow us on Twitter</span>
+                    <span class="visually-hidden"> Opens in a new window</span></a>
+			</li>
+            <li class="social-item">
+                    <a class="social-link " href="https://www.facebook.com/bankofengland.co.uk" target="_blank">
+                            <span class="icon-facebook"></span>
+                        <span class="si-text">Add us on Facebook</span>
+                    <span class="visually-hidden"> Opens in a new window</span></a>
+			</li>
+            <li class="social-item">
+                    <a class="social-link " href="https://www.instagram.com/bankofengland" target="_blank">
+                            <span class="icon-instagram"></span>
+                        <span class="si-text">Follow us on Instagram</span>
+                    <span class="visually-hidden"> Opens in a new window</span></a>
+			</li>
+            <li class="social-item">
+                    <a class="social-link " href="https://www.threads.com/@bankofengland" target="_blank">
+                            <span class="icon-treads"></span>
+                        <span class="si-text">Follow us on Threads</span>
+                    <span class="visually-hidden"> Opens in a new window</span></a>
+			</li>
+            <li class="social-item">
+                    <a class="social-link " href="https://tiktok.com/@bankofengland" target="_blank">
+                            <span class="icon-tiktok"></span>
+                        <span class="si-text">Follow us on TikTok</span>
+                    <span class="visually-hidden"> Opens in a new window</span></a>
+			</li>
+            <li class="social-item">
+                    <a class="social-link " href="https://www.youtube.com/user/bankofenglanduk" target="_blank">
+                            <span class="icon-youtube-play"></span>
+                        <span class="si-text">Watch us on Youtube</span>
+                    <span class="visually-hidden"> Opens in a new window</span></a>
+			</li>
+            <li class="social-item">
+                    <a class="social-link " href="https://www.flickr.com/photos/bankofengland/albums" target="_blank">
+                            <span class="icon-flickr"></span>
+                        <span class="si-text">Find us on Flickr</span>
+                    <span class="visually-hidden"> Opens in a new window</span></a>
+			</li>
+    </ul>
+</div>
+						
+
+<div class="footer-social-bank">
+		<h3 class="exclude-navigation">Museum</h3>
+    <ul class="social-links">
+            <li class="social-item">
+                    <a class="social-link " href="https://www.facebook.com/boemuseum" target="_blank">
+                            <span class="icon-facebook"></span>
+                        <span class="si-text">Like the Bank of England museum on Facebook</span>
+                    <span class="visually-hidden"> Opens in a new window</span></a>
+			</li>
+            <li class="social-item">
+                    <a class="social-link " href="https://instagram.com/boemuseum" target="_blank">
+                            <span class="icon-instagram"></span>
+                        <span class="si-text">Follow the Bank of England museum on Instagram</span>
+                    <span class="visually-hidden"> Opens in a new window</span></a>
+			</li>
+            <li class="social-item">
+                    <a class="social-link " href="https://www.threads.net/@boemuseum" target="_blank">
+                            <span class="icon-treads"></span>
+                        <span class="si-text">Follow the Bank of England museum on Threads</span>
+                    <span class="visually-hidden"> Opens in a new window</span></a>
+			</li>
+            <li class="social-item">
+                    <a class="social-link " href="http://www.tiktok.com/@boemuseum.uk" target="_blank">
+                            <span class="icon-tiktok"></span>
+                        <span class="si-text">Follow the Bank of England museum on TikTok</span>
+                    <span class="visually-hidden"> Opens in a new window</span></a>
+			</li>
+    </ul>
+</div>
+					</div>
+				</li>
+			</ul>
+		</div>
+
+	</div>
+	<div class="col3">
+		
+<div class="footer-topics">
+    <ul class="accordion" data-accordion-mobile="">
+        <li id="item-5">
+            <div class="accordion-head">
+                <h3 class="exclude-navigation">
+                    <span class="display-lap-desk">Useful links</span>
+                    <button class="accordion-button">Useful links<span class="accordion-toggle"></span></button>
+                </h3>
+            </div>
+			<div class="accordion-content">
+				<ul class="footer-links">
+						<li class="footer-item">
+                                <a href="/about" class="footer-link">
+                                    About us
+                                </a>
+						</li>
+						<li class="footer-item">
+                                <a href="/archive" class="footer-link">
+                                    Archive
+                                </a>
+						</li>
+						<li class="footer-item">
+                                <a href="/careers" class="footer-link">
+                                    Careers
+                                </a>
+						</li>
+						<li class="footer-item">
+                                <a href="/contact" class="footer-link">
+                                    Contact us
+                                </a>
+						</li>
+						<li class="footer-item">
+                                <a href="/explainers" class="footer-link">
+                                    Explainers
+                                </a>
+						</li>
+						<li class="footer-item">
+                                <a href="/faq" class="footer-link">
+                                    FAQs
+                                </a>
+						</li>
+						<li class="footer-item">
+                                <a href="/freedom-of-information" class="footer-link">
+                                    Freedom of Information
+                                </a>
+						</li>
+						<li class="footer-item">
+                                <a href="/glossary" class="footer-link">
+                                    Glossary
+                                </a>
+						</li>
+						<li class="footer-item">
+                                <a href="/museum" class="footer-link">
+                                    Museum
+                                </a>
+						</li>
+						<li class="footer-item">
+                                <a href="/subscribe-to-emails" class="footer-link">
+                                    Subscribe to emails
+                                </a>
+						</li>
+				</ul>
+			</div>
+		</li>
+	</ul>
+</div>
+	</div>
+	<div class="col3">
+		<div class="footer-contact">
+			
+<h3 class="exclude-navigation">Bank of England</h3>
+<ul class="footer-contact-info">
+    <li class="footer-address">Threadneedle Street, London, EC2R 8AH</li>
+    <li class="footer-tel">Switchboard: <a class="footer-tel-link" href="tel://00442034614444" target="_blank">+44(0)20 3461 4444<span class="visually-hidden"> Opens in a new window</span></a></li>
+    <li class="footer-tel">Enquiries: <a class="footer-tel-link" href="tel://00442034614878" target="_blank">+44(0)20 3461 4878<span class="visually-hidden"> Opens in a new window</span></a></li>
+</ul>
+			
+<h3 class="exclude-navigation">Bank of England Museum</h3>
+<ul class="footer-contact-info">
+    <li class="footer-address">Bartholomew Lane, London, EC2R 8AH</li>
+</ul>
+		</div>
+	</div>
+	<div class="col3">
+		
+	<div class="container-seal">
+		<a class="icon-seal" href="/"><img src="/-/media/boe/images/logo/footer-logo.svg?h=50&amp;iar=0&amp;mh=50&amp;mw=240&amp;w=50&amp;hash=21937D63AC8E857977043CB73AE10F74" alt="Bank of England home" width="50" height="50"></a>
+	</div>
+
+	</div>
+</div>
+
+<div class="footer-copyright">
+	<div class="container">
+		<div class="col12">
+			
+<ul class="list-inline">
+	    <li class="list-inline__item"> 
+			    <a href="/accessibility" class="list-inline__link">
+Accessibility statement			    </a>
+	    </li>
+	    <li class="list-inline__item"> 
+			    <a href="/legal/privacy-and-cookie-policy" class="list-inline__link">
+Cookies			    </a>
+	    </li>
+	    <li class="list-inline__item"> 
+			    <a href="/about/gymraeg" class="list-inline__link">
+						<span lang="cy">
+							Cymraeg
+						</span>
+			    </a>
+	    </li>
+	    <li class="list-inline__item"> 
+			    <a href="/legal" class="list-inline__link">
+Legal			    </a>
+	    </li>
+	    <li class="list-inline__item"> 
+			    <a href="/legal/privacy" class="list-inline__link">
+Privacy			    </a>
+	    </li>
+	    <li class="list-inline__item"> 
+			    <a href="/sitemap" class="list-inline__link">
+Sitemap			    </a>
+	    </li>
+</ul>
+
+
+			
+<p class="text-copyright">©2026 Bank of England&nbsp;</p>
+		</div>
+	</div>
+</div>
+		</footer>
+		<script src="/scripts/boe.vendor.min.js?ver=98f91" type="text/javascript"></script>
+<script src="/scripts/boe.min.js?ver=98f91" type="text/javascript"></script>
+<script src="/-/media/css/search-bundle-script.js?ver=BB56DD&amp;mode=npe" type="text/javascript"></script>
+<script src="/-/media/css/search-new-js.js?ver=6AFCD3&amp;mode=npe" type="text/javascript"></script>
+
+		
+		
+	</div>
+
+<script type="text/javascript" id="" charset="">window._monsido=window._monsido||{token:"uMFlowGh0Wj-ZlO1FuLwbQ",statistics:{enabled:!0,documentTracking:{enabled:!0,documentCls:"download",documentIgnoreCls:"ignore_download",documentExt:"pdf zip ppt pptx doc docx xls xlsx csv".split(" ")}},heatmap:{enabled:!0}};</script>
+<script id="" text="" charset="" type="text/javascript" src="https://app-script.monsido.com/v2/monsido-script.js"></script><iframe sandbox="" aria-hidden="true" style="display: none;"></iframe></body><grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration><iframe id="ce_proto_iframe" title="CrazyEgg Tracking iframe" aria-hidden="true" style="display: none;"></iframe></html>
